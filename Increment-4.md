@@ -1,4 +1,7 @@
 ## INCREMENT 4
+###  FITNESS DIARY
+
+
 
 ABOUT THE PROGRESS:
 •	We have created a login and register page for user.
